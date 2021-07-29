@@ -6,10 +6,10 @@
     - Organização de eventos com o oferecimento de serviços básicos para pets
       - Eventos organizados por voluntários e com flexibilidade de região
     - Cadastramento de voluntários e participantes dos eventos 
-      - 2 tipos de voluntários
+      - 2 tipos de voluntários:
         - Organizadores 
         - Ajudantes 
-      - Participantes 
+      - Participantes: 
         - Cadastro em eventos 
         - Publicação de animais para adoção
       - Divulgação de animais para adoção 
