@@ -10,7 +10,7 @@
 | Antonio Ruan Moura Barreto | Presente |
 | Arthur Manuel Florêncio Sena | Presente |
 | Edvan Barreira Gomes Junior | Não Presente |
-| Gabriela da Gama Pivetta | Não Presente |
+| Gabriela da Gama Pivetta | Presente |
 | Júlio César Schneider Martins | Presente  |
 | Paulo Gonçalves Lima | Presente |
 | Pedro Vítor de Salles Cella | Presente |
