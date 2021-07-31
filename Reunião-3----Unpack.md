@@ -1,7 +1,6 @@
 ## ATA de reunião (28/07):
 ## Pauta (Unpack)
-- Apresentação do 5W2H 
-- A partir do 5W2H foram debatidas sugestões iniciais do escopo do projeto
+- Início da fase de Unpack da Design Sprint, já que nem todos os integrantes estavam presentes o BrainStorm e o 5W2H foram adiados para o dia seguinte (29/07 Quinta Feira), porém alguns pontos foram levantados em relação ao escopo do projeto, dentre eles:
   - Discussão sobre a regra de negócio baseada em 3 pontos principais 
     - Organização de eventos com o oferecimento de serviços básicos para pets
       - Eventos organizados por voluntários e com flexibilidade de região
