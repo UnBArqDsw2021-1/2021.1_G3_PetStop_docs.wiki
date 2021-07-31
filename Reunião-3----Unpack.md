@@ -15,7 +15,7 @@
       - Divulgação de animais para adoção 
 
 
-| <b>Presentes na reunião (20/07/2021)</b> | <b>Info</b> |
+| <b>Presentes na reunião (28/07/2021)</b> | <b>Info</b> |
 | --- | --- |
 | Antonio Ruan Moura Barreto | Não Presente |
 | Arthur Manuel Florêncio Sena | Presente |
