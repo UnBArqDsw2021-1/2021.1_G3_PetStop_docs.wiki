@@ -1,7 +1,7 @@
 ## ATA de reunião (27/07):
 ## Pauta
-- O grupo decidiu realizar um <i>brainstorm</i> e o 5W2H no mesmo dia, sendo realizado na Quarta às 20h
-- Após realizado esses artefatos será dividido em pequenos grupos e cada grupo se responsabilizará em fazer um RichPicture
+- O grupo decidiu realizar um <i>brainstorm</i> e o 5W2H no mesmo dia (Unpack), sendo realizado na Quarta às 20h;
+- Após realizado esses artefatos será dividido em pequenos grupos e cada grupo se responsabilizará em fazer um RichPicture (Sketch).
 
 | <b>Presentes na reunião (27/07/2021)</b> | <b>Info</b> |
 | --- | --- |
