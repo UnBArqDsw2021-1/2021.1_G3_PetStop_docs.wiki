@@ -1,0 +1,2 @@
+- Apresentação do 5W2H 
+- A partir do 5W2H foram debatidas sugestões iniciais do escopo do projeto
