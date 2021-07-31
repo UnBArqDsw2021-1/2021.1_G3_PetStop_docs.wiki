@@ -1,5 +1,5 @@
 ## ATA de reunião (28/07):
-## Pauta
+## Pauta (Unpack)
 - Apresentação do 5W2H 
 - A partir do 5W2H foram debatidas sugestões iniciais do escopo do projeto
   - Discussão sobre a regra de negócio baseada em 3 pontos principais 
